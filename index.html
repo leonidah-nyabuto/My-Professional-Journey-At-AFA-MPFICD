@@ -1,0 +1,136 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AFA Experience</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; }
+    header { background: #2c3e50; color: white; padding: 15px; text-align: center; }
+    nav { background: #34495e; padding: 10px; text-align: center; }
+    nav a { color: white; margin: 10px; text-decoration: none; font-weight: bold; }
+    nav a:hover { text-decoration: underline; }
+    section { padding: 20px; }
+    footer { background: #2c3e50; color: white; text-align: center; padding: 10px; position: fixed; width: 100%; bottom: 0; }
+  </style>
+</head>
+<body><header>
+  <h1>My Journey at AFA</h1>
+  <p>Documenting my experience since joining</p>
+  </header><nav>
+  <a href="#home">Home</a>
+  <a href="#about">About</a>
+  <a href="#tasks">Tasks</a>
+  <a href="#skills">Skills</a>
+  <a href="#challenges">Challenges</a>
+</nav><section id="home">
+  <h2>Welcome</h2>
+  <p>This website highlights my journey and experiences at AFA since I joined. It showcases the tasks I have handled, the skills I have gained, and the challenges I have overcome.</p>
+</section><section id="about">
+  <h2>About My Role</h2>
+  <p>Since joining AFA, I have been involved in ICT support activities. My responsibilities include assisting users with technical issues, maintaining systems, and ensuring smooth operation of IT services.</p>
+</section><section id="tasks">
+  <h2>Tasks and Responsibilities</h2>
+  <ul>
+    <li>Troubleshooting computer hardware and software issues</li>
+    <li>Installing and configuring applications</li>
+    <li>Providing user support and helpdesk services</li>
+    <li>Maintaining network connectivity</li>
+  </ul>
+</section><section id="skills">
+  <h2>Skills Acquired</h2>
+  <ul>
+    <li>Problem-solving skills</li>
+    <li>Technical troubleshooting</li>
+    <li>Customer support and communication</li>
+    <li>System maintenance</li>
+  </ul>
+</section><section id="learning">
+  <h2>What I Have Learnt</h2>
+  <p>During my time at AFA, I have gained practical knowledge that has strengthened both my technical and professional abilities. Some of the key things I have learnt include:</p>
+  <ul>
+    <li>How to diagnose and fix common computer issues efficiently</li>
+    <li>Installing and configuring operating systems and applications</li>
+    <li>Handling real-time user support in a professional environment</li>
+    <li>Understanding basic networking and connectivity troubleshooting</li>
+    <li>Working with different users and improving communication skills</li>
+  </ul>
+</section><section id="challenges">
+  <h2>Challenges and Solutions</h2>
+  <p>Throughout my experience at AFA, I have encountered several challenges that helped me grow and improve my skills:</p>
+  <ul>
+    <li><strong>System failures:</strong> Learned how to troubleshoot and restore systems effectively</li>
+    <li><strong>Network issues:</strong> Diagnosed connectivity problems and applied solutions</li>
+    <li><strong>User-related challenges:</strong> Improved patience and communication while assisting users</li>
+    <li><strong>New technologies:</strong> Adapted quickly by researching and learning on the job</li>
+  </ul>
+</section><section id="challenges">
+  <h2>Challenges and Solutions</h2>
+  <p>During my time at AFA, I have faced various challenges such as system failures and network issues. Through teamwork and research, I have been able to resolve these issues effectively.</p>
+<h3>Example Case</h3>
+<p>One of the challenges I faced involved a Microsoft account password reset issue where the system indicated that self-service password reset was not enabled. This required escalation to the system administrator for resolution, highlighting the importance of user account configuration and administrative controls.</p>  <p><em></p>  <div style="margin-top:20px; text-align:center;">
+    <h4>Screenshot of the Issue</h4>
+    <img src="screenshot1.jpg" alt="Password Reset Issue" style="max-width:100%; border-radius:10px; box-shadow:0 4px 10px rgba(0,0,0,0.2);">
+    <p style="font-size:14px; color:gray;">Example of a Microsoft password reset restriction requiring administrator intervention.</p>
+  </div>  <p></em></p>
+</section><section id="challenges">
+  <h2>Challenges and Solutions</h2>
+  <p>During my time at AFA, I have faced various challenges such as system failures and network issues. Through teamwork and research, I have been able to resolve these issues effectively.</p>
+</section><footer>
+  <p>&copy; 2026 My AFA Experience</p>
+</footer> <!-- Scroll to Top Button --><button onclick="scrollToTop()" id="scrollBtn" title="Go to top">↑</button>
+
+  <style>
+    #scrollBtn {
+      display: none;
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      z-index: 99;
+      border: none;
+      outline: none;
+      background-color: #34495e;
+      color: white;
+      cursor: pointer;
+      padding: 10px 15px;
+      border-radius: 50%;
+      font-size: 18px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+    }
+
+    #scrollBtn:hover {
+      background-color: #2c3e50;
+    }
+  </style>  <script>
+    // Show button when user scrolls down
+    window.onscroll = function() {
+      let btn = document.getElementById("scrollBtn");
+      if (document.body.scrollTop > 100 || document.documentElement.scrollTop > 100) {
+        btn.style.display = "block";
+      } else {
+        btn.style.display = "none";
+      }
+    };
+
+    // Scroll to top function
+    function scrollToTop() {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+  </script>  <!-- Scroll Progress Bar -->  <div id="progressBar"></div>  <style>
+    #progressBar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 0%;
+      height: 5px;
+      background: #3498db;
+      z-index: 100;
+    }
+  </style>  <script>
+    window.addEventListener('scroll', function() {
+      let scrollTop = document.documentElement.scrollTop || document.body.scrollTop;
+      let scrollHeight = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+      let progress = (scrollTop / scrollHeight) * 100;
+      document.getElementById('progressBar').style.width = progress + '%';
+    });
+  </script></body>
+</html>
